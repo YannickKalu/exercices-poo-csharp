@@ -1,0 +1,14 @@
+C:\Users\yanee\RiderProjects\Excercices POO\obj\Debug\net9.0\Excercices POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yanee\RiderProjects\Excercices POO\obj\Debug\net9.0\Excercices POO.AssemblyInfoInputs.cache
+C:\Users\yanee\RiderProjects\Excercices POO\obj\Debug\net9.0\Excercices POO.AssemblyInfo.cs
+C:\Users\yanee\RiderProjects\Excercices POO\obj\Debug\net9.0\Excercices POO.csproj.CoreCompileInputs.cache
+C:\Users\yanee\RiderProjects\Excercices POO\bin\Debug\net9.0\Excercices POO.exe
+C:\Users\yanee\RiderProjects\Excercices POO\bin\Debug\net9.0\Excercices POO.deps.json
+C:\Users\yanee\RiderProjects\Excercices POO\bin\Debug\net9.0\Excercices POO.runtimeconfig.json
+C:\Users\yanee\RiderProjects\Excercices POO\bin\Debug\net9.0\Excercices POO.dll
+C:\Users\yanee\RiderProjects\Excercices POO\bin\Debug\net9.0\Excercices POO.pdb
+C:\Users\yanee\RiderProjects\Excercices POO\obj\Debug\net9.0\Excercices POO.dll
+C:\Users\yanee\RiderProjects\Excercices POO\obj\Debug\net9.0\refint\Excercices POO.dll
+C:\Users\yanee\RiderProjects\Excercices POO\obj\Debug\net9.0\Excercices POO.pdb
+C:\Users\yanee\RiderProjects\Excercices POO\obj\Debug\net9.0\Excercices POO.genruntimeconfig.cache
+C:\Users\yanee\RiderProjects\Excercices POO\obj\Debug\net9.0\ref\Excercices POO.dll
